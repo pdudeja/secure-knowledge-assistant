@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "secure-knowledge-assistant": {
+      "command": "/home/parmod-dudeja/Parmod/ttn/secure-knowledge-assistant/.venv/bin/python",
+      "args": ["-m", "ska.mcp_server"],
+      "cwd": "/home/parmod-dudeja/Parmod/ttn/secure-knowledge-assistant",
+      "env": {
+        "PYTHONPATH": "src",
+        "SKA_MCP_API_KEY": "hr_key"
+      }
+    }
+  }
+}

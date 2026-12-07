@@ -1,0 +1,18 @@
+services:
+  ska-api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    environment:
+      SKA_CORPUS_DIR: /app/data/sample_docs
+      SKA_CHROMA_DIR: /app/data/chroma
+      SKA_AUDIT_LOG: /app/data/audit.log
+    volumes:
+      - ska-chroma:/app/data/chroma
+      - ska-audit:/app/data
+
+volumes:
+  ska-chroma:
+  ska-audit:
